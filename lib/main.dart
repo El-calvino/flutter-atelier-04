@@ -1,3 +1,5 @@
+import 'dart:ffi';
+
 import 'package:flutter/material.dart';
 
 void main() {
@@ -23,9 +25,10 @@ class _MyWidgetState extends State<MyWidget> {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Text("Atelier 4 - StatefullWidget"),
+              Text("Atelier 4 - StatefullWidget", style: TextStyle(color: Colors.blueAccent,fontSize: 40),),
 
-              Text("La valeur du compteur est : $compteur"),
+
+              Text("La valeur du compteur est : $compteur", style: TextStyle(color: Colors.amber),),
 
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -59,7 +62,7 @@ class _MyWidgetState extends State<MyWidget> {
                 ],
               ),
 
-              Text("Merci de choisir le degre de rotation"),
+              Text("Merci de choisir le degre de rotation", style: TextStyle(color: Colors.red),),
 
               Slider(
                 value: degre,
@@ -72,7 +75,7 @@ class _MyWidgetState extends State<MyWidget> {
                 },
               ),
 
-              Text("Le degre choisi est ${degre.toStringAsFixed(0)}"),
+              Text("Le degre choisi est ${degre.toStringAsFixed(0)}", style: TextStyle(color: Colors.red),),
             ],
           ),
         ),
